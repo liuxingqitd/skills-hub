@@ -61,5 +61,12 @@
     "skillsPath": "$HOME/.openclaw/skills",
     "description": "开源自主 AI agent，支持本地技能扩展和自动化工作流",
     "homepage": "https://openclaw.ai/"
+  },
+  {
+    "id": "rovo",
+    "name": "Rovo CLI",
+    "skillsPath": "$HOME/.rovo/skills",
+    "description": "Atlassian 推出的终端 AI 编程助手，支持自定义技能",
+    "homepage": "https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta"
   }
 ]

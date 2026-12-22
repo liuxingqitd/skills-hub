@@ -1547,6 +1547,13 @@ fn builtin_registry() -> Vec<AgentDefinition> {
             "开源终端 AI 编程助手，支持多模型、多供应商的灵活编码体验",
             "https://opencode.ai",
         ),
+        builtin(
+            "rovo",
+            "Rovo CLI",
+            "$HOME/.rovo/skills",
+            "Atlassian 推出的终端 AI 编程助手，支持自定义技能",
+            "https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta",
+        ),
     ]
 }
 

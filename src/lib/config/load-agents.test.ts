@@ -71,6 +71,20 @@ describe("loadAgents", () => {
     expect(codex?.skillsPath).toBe(join(codexHome, "skills"));
   });
 
+  it("discovers Rovo CLI skills in the standalone home directory", async () => {
+    const home = await makeTempRoot("load-agents-rovo-");
+    vi.stubEnv("HOME", home);
+    vi.stubEnv("USERPROFILE", home);
+    const skillsPath = join(home, ".rovo", "skills");
+    await makeSkill(skillsPath, "example");
+
+    const agents = await loadAllRegistryAgents();
+    const rovo = agents.filter((agent) => agent.id === "rovo");
+    expect(rovo).toMatchObject([{ name: "Rovo CLI", builtin: true }]);
+    const detected = await resolveActiveAgentIds(rovo, { enabledIds: [], customized: false });
+    expect(detected.has("rovo")).toBe(true);
+  });
+
   it("falls back to a detected Windows Codex drive-root skills path", async () => {
     const defaultSkillsPath = await makeTempRoot("load-agents-default-codex-");
     const driveRootSkillsPath = await makeTempRoot("load-agents-drive-codex-");

@@ -129,6 +129,7 @@ Skills Hub is agent-agnostic — configure any agent by editing `config/agents.j
 - Cursor
 - Claude Code
 - Windsurf
+- Rovo CLI (`~/.rovo/skills`)
 - [Add yours →](CONTRIBUTING.md)
 
 ## Roadmap
