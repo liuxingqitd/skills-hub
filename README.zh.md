@@ -114,6 +114,7 @@ Skills Hub 是 agent 无关的 —— 修改 `config/agents.json` 即可添加�
 - Cursor
 - Claude Code
 - Windsurf
+- Rovo CLI (`~/.rovo/skills`)
 - [添加你的 →](CONTRIBUTING.md)
 
 ## 路线图
